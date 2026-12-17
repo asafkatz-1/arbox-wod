@@ -1,0 +1,45 @@
+{
+  "fetched_at": "2026-12-17T14:20:24.688624+02:00",
+  "days": {
+    "2026-12-17": [
+      {
+        "section": "Warm Up",
+        "category": "WOD",
+        "type": "General",
+        "comment": "2 Rounds \n20 Mountain Climbers \n15 Good mornings \n10 Overhead Squat \n5/5 Side Plank Hip Extensions"
+      },
+      {
+        "section": "Strength",
+        "category": "WOD",
+        "type": "General",
+        "comment": "15min E3mom\n3 Push Press \n2 Push Jerk"
+      },
+      {
+        "section": "Metcon",
+        "category": "WOD",
+        "type": "General",
+        "comment": "16min Amrap\n15 Sdhp(50/35)\n12 Ring Dips / Push Ups\n9 Db Thrusters(2x22.5/15)"
+      },
+      {
+        "section": "Strength",
+        "category": "Weightlifting",
+        "type": "General",
+        "comment": "15min E3mom\n3 Derficit Squat Snatch \n\n\n\n5 Sets\n3 Deficit Snatch Pulls @ 100%\n\n5 Sets\n1 Snatch Balance \n1 Oh Squat"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "section": "Warm Up",
+        "category": "WOD",
+        "type": "General",
+        "comment": "200m Run \n10 Hollow Arch Kip\n10 Knee Raises \n20 Spt \n20 Akbs \n20 Goblet Squat"
+      },
+      {
+        "section": "Metcon",
+        "category": "WOD",
+        "type": "General",
+        "comment": "35min Amrap\nIn Pairs\n10-20-30-40...\nHang Db C+J(2x22.5/15)\nBurpee Box Jump Overs\nCal Row/Bike/Ski\nSync Partner Wallball Sit Ups"
+      }
+    ]
+  }
+}
