@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T17:35:24.181321+02:00",
+  "fetched_at": "2026-12-17T19:20:34.650380+02:00",
   "days": {
     "2026-12-17": [
       {
@@ -40,6 +40,162 @@
         "type": "General",
         "comment": "35min Amrap\nIn Pairs\n10-20-30-40...\nHang Db C+J(2x22.5/15)\nBurpee Box Jump Overs\nCal Row/Bike/Ski\nSync Partner Wallball Sit Ups"
       }
-    ]
+    ],
+    "2026-12-19": [
+      {
+        "section": "Warm Up",
+        "category": "WOD",
+        "type": "General",
+        "comment": "2 Rounds \n400m Bike/200m Ski \n20 Shoulder Taps \n10 Plank to Pike \n10 Akbs \n10 Kb Sdhp \n10 Goblet Squat"
+      },
+      {
+        "section": "Strength",
+        "category": "WOD",
+        "type": "General",
+        "comment": "15min E3mom\n8 Alt Front Rack Lunges(From The Rig) \n7/7 Db Upright Row"
+      },
+      {
+        "section": "Metcon",
+        "category": "WOD",
+        "type": "General",
+        "comment": "16min Amrap\n18 Kb Goblett Squats(24/16) \n14 Kb Snatch\n10 Hspu/Open/Pike"
+      },
+      {
+        "section": "Strength",
+        "category": "Strongman",
+        "type": "General",
+        "comment": "15min E3mom\n6 Fat Bar Overhead Lunges \n6 Weighted Pull Ups/Strict/Banded"
+      },
+      {
+        "section": "Metcon",
+        "category": "Strongman",
+        "type": "General",
+        "comment": "16min Amrap\n12 Kb Snatch(32/24) \n30m Sandbag Shoulder Carry70/50)\n12 Kb Squat Clean\n30m Sandbag Front Carry70/50)"
+      }
+    ],
+    "2026-12-20": [
+      {
+        "section": "Warm Up",
+        "category": "WOD",
+        "type": "General",
+        "comment": "2 Rounds \n20 Mountain Climbers \n15 Good mornings \n10 Overhead Squat \n5/5 Side Plank Hip Extensions \n\nThen \nBurgener Warm Up"
+      },
+      {
+        "section": "Strength",
+        "category": "WOD",
+        "type": "General",
+        "comment": "15min E3mom\n1 Snatch Pull \n3 Squat Snatch"
+      },
+      {
+        "section": "Metcon",
+        "category": "WOD",
+        "type": "General",
+        "comment": "16min Amrap\n10 Deadlifts(83/60)\n12 Burpees\n35 Du/70 Su"
+      },
+      {
+        "section": "Strength",
+        "category": "Endurance",
+        "type": "General",
+        "comment": "15min E3mom\n16/13 Cal Row/Ski\n15 Db Oh Situps(22.5/15)\n30 Du/60 Su"
+      },
+      {
+        "section": "Metcon",
+        "category": "Endurance",
+        "type": "General",
+        "comment": "20min Amrap\n5-10-15-20-25...\nCal Bike\nAkbs(24/16)\nBox Jumps(70/60)"
+      }
+    ],
+    "2026-12-21": [
+      {
+        "section": "Warm Up",
+        "category": "WOD",
+        "type": "General",
+        "comment": "2 Rounds \n5/5 Half Knelling Shoulder Rotations \n15 Kb Sdhp \n10/10 Kb Press \n10 V- Ups \n10 Superman Raises"
+      },
+      {
+        "section": "Strength",
+        "category": "WOD",
+        "type": "General",
+        "comment": "15min E3mom \n7-10 S.Hspu/Open/Hs Hold \n5/5 Lateral Box Step ups"
+      },
+      {
+        "section": "Metcon",
+        "category": "WOD",
+        "type": "General",
+        "comment": "4 Rounds For Time\n10x15m KB Farmer Carry(32/24) \n15 S2Oh(2x22.5/15) \n20 Ttb\n\n20min T.c."
+      }
+    ],
+    "2026-12-22": [
+      {
+        "section": "Warm Up",
+        "category": "WOD",
+        "type": "General",
+        "comment": "2 Rounds \n10x 15m Shuttle Run \n10 Akbs \n10 Goblet Squats \n10 Push Ups"
+      },
+      {
+        "section": "Strength",
+        "category": "WOD",
+        "type": "General",
+        "comment": "15min E3mom \n10x 15m Shuttle Run \n8 Burpee Pull Ups"
+      },
+      {
+        "section": "Metcon",
+        "category": "WOD",
+        "type": "General",
+        "comment": "20min Amrap\n20/16 Cal Row/Bike/Ski\n15 Box Jump Overs\n20 Wallballs(20/14)"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "section": "Warm Up",
+        "category": "WOD",
+        "type": "General",
+        "comment": "2 Rounds \n20 Du/40 Su \n10 Spt\n10 Ring Rows \n10 Alt Lunges \n10 Hollow Rocks"
+      },
+      {
+        "section": "Strength",
+        "category": "WOD",
+        "type": "General",
+        "comment": "15min E3mom\n3 Push Press \n2 Push Jerk"
+      },
+      {
+        "section": "Metcon",
+        "category": "WOD",
+        "type": "General",
+        "comment": "3 Rounds For Time\n12 G2OH(60/43)\n10 Bmu/Jbmu/Bpu \n5 Wall Walks \n\n20min T.c."
+      }
+    ],
+    "2026-12-24": [
+      {
+        "section": "Warm Up",
+        "category": "WOD",
+        "type": "General",
+        "comment": "2 Rounds \n20 Goblet Squat\n10 Ring Rows \n10 Push Up to Pike \n10 Hollow Rocks"
+      },
+      {
+        "section": "Strength",
+        "category": "WOD",
+        "type": "General",
+        "comment": "15min E3mom\n3 Back Squats@ 85%"
+      },
+      {
+        "section": "Metcon",
+        "category": "WOD",
+        "type": "General",
+        "comment": "A.3min Amrap \n9 Thrusters (43/30) \n30 Du/60 Su \n\nRest 2min \n\nB. 3min Amrap \n10 Alt Db Box Step Over \n10 C2B/Pu/Jpu/RR \n\nRest 2min \n\nA/B/A/B"
+      },
+      {
+        "section": "Strength",
+        "category": "Weightlifting",
+        "type": "General",
+        "comment": "15min E3mom\n1 Deficit Clean Pull\n1 Hang Squat Clean\n1 Deficit Squat Clean \n\n5 Sets\n3 Deficit Clean Deadlifts @ 105%\n\n3 Sets\n3 Front Squats"
+      }
+    ],
+    "2026-12-25": [],
+    "2026-12-26": [],
+    "2026-12-27": [],
+    "2026-12-28": [],
+    "2026-12-29": [],
+    "2026-12-30": []
   }
 }
