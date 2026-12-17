@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Fetch Arbox WOD content for today and tomorrow (Asia/Jerusalem).
+"""Fetch Arbox WOD content for today and the next 13 days (Asia/Jerusalem),
+i.e. everything the box has published (Asaf asked 2026-12-17 to always
+fetch all available days, not just today+tomorrow).
 
 Runs in GitHub Actions. Credentials come from repository secrets
 (ARBOX_EMAIL, ARBOX_PASSWORD) and are never printed or written to disk.
@@ -87,7 +89,7 @@ def main():
     auth = {"accesstoken": token, "refreshtoken": refresh or ""}
     today = datetime.now(ZoneInfo("Asia/Jerusalem")).date()
     out = {"fetched_at": datetime.now(ZoneInfo("Asia/Jerusalem")).isoformat(), "days": {}}
-    for offset in (0, 1):
+    for offset in range(14):
         day = today + timedelta(days=offset)
         result = post("logbook/workouts", {"date": day.isoformat()}, auth)
         out["days"][day.isoformat()] = extract_sections(result.get("data"))
