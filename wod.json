@@ -1,32 +1,6 @@
 {
-  "fetched_at": "2026-12-17T19:20:34.650380+02:00",
+  "fetched_at": "2026-12-18T05:40:14.981133+02:00",
   "days": {
-    "2026-12-17": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "2 Rounds \n20 Mountain Climbers \n15 Good mornings \n10 Overhead Squat \n5/5 Side Plank Hip Extensions"
-      },
-      {
-        "section": "Strength",
-        "category": "WOD",
-        "type": "General",
-        "comment": "15min E3mom\n3 Push Press \n2 Push Jerk"
-      },
-      {
-        "section": "Metcon",
-        "category": "WOD",
-        "type": "General",
-        "comment": "16min Amrap\n15 Sdhp(50/35)\n12 Ring Dips / Push Ups\n9 Db Thrusters(2x22.5/15)"
-      },
-      {
-        "section": "Strength",
-        "category": "Weightlifting",
-        "type": "General",
-        "comment": "15min E3mom\n3 Derficit Squat Snatch \n\n\n\n5 Sets\n3 Deficit Snatch Pulls @ 100%\n\n5 Sets\n1 Snatch Balance \n1 Oh Squat"
-      }
-    ],
     "2026-12-18": [
       {
         "section": "Warm Up",
@@ -196,6 +170,7 @@
     "2026-12-27": [],
     "2026-12-28": [],
     "2026-12-29": [],
-    "2026-12-30": []
+    "2026-12-30": [],
+    "2026-12-31": []
   }
 }
