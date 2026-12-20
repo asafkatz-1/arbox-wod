@@ -1,38 +1,6 @@
 {
-  "fetched_at": "2026-12-19T17:27:07.502859+02:00",
+  "fetched_at": "2026-12-20T05:34:40.894003+02:00",
   "days": {
-    "2026-12-19": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "2 Rounds \n400m Bike/200m Ski \n20 Shoulder Taps \n10 Plank to Pike \n10 Akbs \n10 Kb Sdhp \n10 Goblet Squat"
-      },
-      {
-        "section": "Strength",
-        "category": "WOD",
-        "type": "General",
-        "comment": "15min E3mom\n8 Alt Front Rack Lunges(From The Rig) \n7/7 Db Upright Row"
-      },
-      {
-        "section": "Metcon",
-        "category": "WOD",
-        "type": "General",
-        "comment": "16min Amrap\n18 Kb Goblett Squats(24/16) \n14 Kb Snatch\n10 Hspu/Open/Pike"
-      },
-      {
-        "section": "Strength",
-        "category": "Strongman",
-        "type": "General",
-        "comment": "15min E3mom\n6 Fat Bar Overhead Lunges \n6 Weighted Pull Ups/Strict/Banded"
-      },
-      {
-        "section": "Metcon",
-        "category": "Strongman",
-        "type": "General",
-        "comment": "16min Amrap\n12 Kb Snatch(32/24) \n30m Sandbag Shoulder Carry70/50)\n12 Kb Squat Clean\n30m Sandbag Front Carry70/50)"
-      }
-    ],
     "2026-12-20": [
       {
         "section": "Warm Up",
@@ -158,6 +126,7 @@
     "2026-12-29": [],
     "2026-12-30": [],
     "2026-12-31": [],
-    "2027-01-01": []
+    "2027-01-01": [],
+    "2027-01-02": []
   }
 }
