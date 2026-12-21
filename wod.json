@@ -1,38 +1,6 @@
 {
-  "fetched_at": "2026-12-20T17:31:39.625704+02:00",
+  "fetched_at": "2026-12-21T05:49:58.012917+02:00",
   "days": {
-    "2026-12-20": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "2 Rounds \n20 Mountain Climbers \n15 Good mornings \n10 Overhead Squat \n5/5 Side Plank Hip Extensions \n\nThen \nBurgener Warm Up"
-      },
-      {
-        "section": "Strength",
-        "category": "WOD",
-        "type": "General",
-        "comment": "15min E3mom\n1 Snatch Pull \n3 Squat Snatch"
-      },
-      {
-        "section": "Metcon",
-        "category": "WOD",
-        "type": "General",
-        "comment": "16min Amrap\n10 Deadlifts(83/60)\n12 Burpees\n35 Du/70 Su"
-      },
-      {
-        "section": "Strength",
-        "category": "Endurance",
-        "type": "General",
-        "comment": "15min E3mom\n16/13 Cal Row/Ski\n15 Db Oh Situps(22.5/15)\n30 Du/60 Su"
-      },
-      {
-        "section": "Metcon",
-        "category": "Endurance",
-        "type": "General",
-        "comment": "20min Amrap\n5-10-15-20-25...\nCal Bike\nAkbs(24/16)\nBox Jumps(70/60)"
-      }
-    ],
     "2026-12-21": [
       {
         "section": "Warm Up",
@@ -127,6 +95,7 @@
     "2026-12-30": [],
     "2026-12-31": [],
     "2027-01-01": [],
-    "2027-01-02": []
+    "2027-01-02": [],
+    "2027-01-03": []
   }
 }
