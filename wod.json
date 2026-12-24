@@ -1,26 +1,6 @@
 {
-  "fetched_at": "2026-12-23T17:42:36.863746+02:00",
+  "fetched_at": "2026-12-24T05:44:59.230303+02:00",
   "days": {
-    "2026-12-23": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "2 Rounds \n20 Du/40 Su \n10 Spt\n10 Ring Rows \n10 Alt Lunges \n10 Hollow Rocks"
-      },
-      {
-        "section": "Strength",
-        "category": "WOD",
-        "type": "General",
-        "comment": "15min E3mom\n3 Push Press \n2 Push Jerk"
-      },
-      {
-        "section": "Metcon",
-        "category": "WOD",
-        "type": "General",
-        "comment": "3 Rounds For Time\n12 G2OH(60/43)\n10 Bmu/Jbmu/Bpu \n5 Wall Walks \n\n20min T.c."
-      }
-    ],
     "2026-12-24": [
       {
         "section": "Warm Up",
@@ -215,6 +195,7 @@
     "2027-01-02": [],
     "2027-01-03": [],
     "2027-01-04": [],
-    "2027-01-05": []
+    "2027-01-05": [],
+    "2027-01-06": []
   }
 }
