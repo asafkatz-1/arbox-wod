@@ -1,32 +1,6 @@
 {
-  "fetched_at": "2026-12-24T17:42:27.361198+02:00",
+  "fetched_at": "2026-12-25T05:45:33.030400+02:00",
   "days": {
-    "2026-12-24": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "2 Rounds \n20 Goblet Squat\n10 Ring Rows \n10 Push Up to Pike \n10 Hollow Rocks"
-      },
-      {
-        "section": "Strength",
-        "category": "WOD",
-        "type": "General",
-        "comment": "15min E3mom\n3 Back Squats@ 85%"
-      },
-      {
-        "section": "Metcon",
-        "category": "WOD",
-        "type": "General",
-        "comment": "A.3min Amrap \n9 Thrusters (43/30) \n30 Du/60 Su \n\nRest 2min \n\nB. 3min Amrap \n10 Alt Db Box Step Over \n10 C2B/Pu/Jpu/RR \n\nRest 2min \n\nA/B/A/B"
-      },
-      {
-        "section": "Strength",
-        "category": "Weightlifting",
-        "type": "General",
-        "comment": "15min E3mom\n1 Deficit Clean Pull\n1 Hang Squat Clean\n1 Deficit Squat Clean \n\n5 Sets\n3 Deficit Clean Deadlifts @ 105%\n\n3 Sets\n3 Front Squats"
-      }
-    ],
     "2026-12-25": [
       {
         "section": "Warm Up",
@@ -196,6 +170,7 @@
     "2027-01-03": [],
     "2027-01-04": [],
     "2027-01-05": [],
-    "2027-01-06": []
+    "2027-01-06": [],
+    "2027-01-07": []
   }
 }
