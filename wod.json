@@ -1,20 +1,6 @@
 {
-  "fetched_at": "2026-12-25T17:37:29.519454+02:00",
+  "fetched_at": "2026-12-26T05:39:47.583096+02:00",
   "days": {
-    "2026-12-25": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "200m Run \n10 Hollow Arch Kip\n10 Knee Raises \n20 Spt \n20 Akbs \n20 Goblet Squat"
-      },
-      {
-        "section": "Strength",
-        "category": "WOD",
-        "type": "General",
-        "comment": "35min Amrap\nIn Pairs\n\n16 Devils Press(2x22.5/15) \n32 Hspu/Open/Pike \n24 Sdhp(60/43) \n12x7.5m Burpee Broad Jump"
-      }
-    ],
     "2026-12-26": [
       {
         "section": "Warm Up",
@@ -171,6 +157,7 @@
     "2027-01-04": [],
     "2027-01-05": [],
     "2027-01-06": [],
-    "2027-01-07": []
+    "2027-01-07": [],
+    "2027-01-08": []
   }
 }
