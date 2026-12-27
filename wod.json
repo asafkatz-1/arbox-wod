@@ -1,38 +1,6 @@
 {
-  "fetched_at": "2026-12-26T17:28:01.603905+02:00",
+  "fetched_at": "2026-12-27T05:44:13.178881+02:00",
   "days": {
-    "2026-12-26": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "2 Rounds \n10 SPT \n5/5 Half Kneeling Shoulder Rotations \n15 Akbs\n10/10 Kb Press \n10 Kb Goblet Squat"
-      },
-      {
-        "section": "Strength",
-        "category": "WOD",
-        "type": "General",
-        "comment": "15min E3mom \n5 Deadlift \n7/7 Db Floor Press"
-      },
-      {
-        "section": "Metcon",
-        "category": "WOD",
-        "type": "General",
-        "comment": "16min Amrap \n21 Akbs(24/16) \n15 Db Oh Situps(22.5/15) \n9 Front Squats(70/50)"
-      },
-      {
-        "section": "Strength",
-        "category": "Strongman",
-        "type": "General",
-        "comment": "15min E3mom \n3 Deficit Fat Bar Deadlift \n7 Db Bench Press(2xDbs)"
-      },
-      {
-        "section": "Metcon",
-        "category": "Strongman",
-        "type": "General",
-        "comment": "16min Amrap \n12 Kb Clusters(24/16) \n15m Sled Push+Drag Back(100/80) \n12 Weighted Pull Ups (12/8) \n15m Sled Push + Drag Back"
-      }
-    ],
     "2026-12-27": [
       {
         "section": "Warm Up",
@@ -158,6 +126,7 @@
     "2027-01-05": [],
     "2027-01-06": [],
     "2027-01-07": [],
-    "2027-01-08": []
+    "2027-01-08": [],
+    "2027-01-09": []
   }
 }
