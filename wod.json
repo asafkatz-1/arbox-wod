@@ -1,38 +1,6 @@
 {
-  "fetched_at": "2026-12-27T17:28:08.449350+02:00",
+  "fetched_at": "2026-12-28T05:52:06.715330+02:00",
   "days": {
-    "2026-12-27": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "2 Rounds \n20 Mountain Climbers \n15 Good mornings \n10 Overhead Squat \n5/5 Side Plank Hip Extensions"
-      },
-      {
-        "section": "Strength",
-        "category": "WOD",
-        "type": "General",
-        "comment": "15min E3mom\n\n10m Hs Walk w Piroutte/ \nWork On Hs Walk/ 30 Sec Hs Hold \n30sec L-Sit/Deadhang"
-      },
-      {
-        "section": "Metcon",
-        "category": "WOD",
-        "type": "General",
-        "comment": "20min Amrap \n21/18 Cal Row/Bike/Ski\n15 G2OH(43/30)\n12 Box Jump Over"
-      },
-      {
-        "section": "Strength",
-        "category": "Endurance",
-        "type": "General",
-        "comment": "15min E3mom\n15/12 Cal Row/Bike/Ski\n10 Alt Db Box Step Ups"
-      },
-      {
-        "section": "Metcon",
-        "category": "Endurance",
-        "type": "General",
-        "comment": "20min Amrap \n5 Pull Ups \n7 Box Jump Overs \n9 Plate G2OH(20/15)"
-      }
-    ],
     "2026-12-28": [
       {
         "section": "Warm Up",
@@ -127,6 +95,7 @@
     "2027-01-06": [],
     "2027-01-07": [],
     "2027-01-08": [],
-    "2027-01-09": []
+    "2027-01-09": [],
+    "2027-01-10": []
   }
 }
