@@ -1,26 +1,6 @@
 {
-  "fetched_at": "2026-12-28T17:43:50.350343+02:00",
+  "fetched_at": "2026-12-29T06:57:24.585116+02:00",
   "days": {
-    "2026-12-28": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "2 Rounds \n20 Du/40 Su \n10 Ring Rows \n10 Alt Lunges \n10 Hollow Rocks \nThen \nBurgner Warm Up"
-      },
-      {
-        "section": "Strength",
-        "category": "WOD",
-        "type": "General",
-        "comment": "15min E3mom \n3 Squat Clean \n1 Jerk"
-      },
-      {
-        "section": "Metcon",
-        "category": "WOD",
-        "type": "General",
-        "comment": "A.3min Amrap \n3 Hang Power Clean(83/60) \n6 Bmu/Jbmu/Bpu \n\nRest 2min \n\nB.3min Amrap \n15 Db S2OH(2x22.5/15) \n10 Burpees Over Db \n\nDo A/B/A/B"
-      }
-    ],
     "2026-12-29": [
       {
         "section": "Warm Up",
@@ -96,6 +76,7 @@
     "2027-01-07": [],
     "2027-01-08": [],
     "2027-01-09": [],
-    "2027-01-10": []
+    "2027-01-10": [],
+    "2027-01-11": []
   }
 }
