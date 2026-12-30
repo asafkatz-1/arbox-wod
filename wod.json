@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T05:47:41.761110+02:00",
+  "fetched_at": "2026-12-30T17:43:32.337072+02:00",
   "days": {
     "2026-12-30": [
       {
@@ -47,8 +47,52 @@
         "comment": "15min E3mom\n1 Snatch Pull\n1 Power Snatch\n1 Squat Snatch\n\n5 Sets\n3 Snatch Deadlifts @ 110%\n\n5 Sets\n1 Snatch Balance \n2 Oh Squat"
       }
     ],
-    "2027-01-01": [],
-    "2027-01-02": [],
+    "2027-01-01": [
+      {
+        "section": "Warm Up",
+        "category": "WOD",
+        "type": "General",
+        "comment": "2 Rounds \n10 SPT \n5/5 Half Kneeling Shoulder Rotations \n15 Akbs\n10/10 Kb Press \n10 Kb Goblet Squat"
+      },
+      {
+        "section": "Metcon",
+        "category": "WOD",
+        "type": "General",
+        "comment": "35min Amrap\nIn Pairs\n\n20 Front Squats(70/50) \n27/24 Cal Row/Bike/Ski\n20 Power Clean(70/50) \n27 Box Jumps"
+      }
+    ],
+    "2027-01-02": [
+      {
+        "section": "Warm Up",
+        "category": "WOD",
+        "type": "General",
+        "comment": "2 Rounds \n10 SPT \n5/5 Half Kneeling Shoulder Rotations \n15 Akbs\n10/10 Kb Press \n10 Kb Goblet Squat"
+      },
+      {
+        "section": "Strength",
+        "category": "WOD",
+        "type": "General",
+        "comment": "15min E3mom \n5 Bench Press\n7/7 One Leg Deadlift"
+      },
+      {
+        "section": "Metcon",
+        "category": "WOD",
+        "type": "General",
+        "comment": "16min Amrap \n10 Alt Db Oh Lunges(R) (22.5/15) \n20 Pull Ups \n10 Alt Db Oh Lunges(L) \n20 Akbs(24/16)"
+      },
+      {
+        "section": "Strength",
+        "category": "Strongman",
+        "type": "General",
+        "comment": "15min E3mom\n3 Tempo Paused Bench(3sec Down+ 3 Sec Pause) \n5/5 Elevated Db One leg Deadlift"
+      },
+      {
+        "section": "Metcon",
+        "category": "Strongman",
+        "type": "General",
+        "comment": "16min Amrap\n10 Alt Db Oh Lunges(R) (22.5/15) \n5 SB to Shoulder (70/50) \n10 Alt Db Oh Lunges(L) \n45m Sb Front Carry"
+      }
+    ],
     "2027-01-03": [],
     "2027-01-04": [],
     "2027-01-05": [],
