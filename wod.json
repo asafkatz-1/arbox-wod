@@ -1,26 +1,6 @@
 {
-  "fetched_at": "2026-12-30T17:43:32.337072+02:00",
+  "fetched_at": "2026-12-31T05:45:59.276828+02:00",
   "days": {
-    "2026-12-30": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "2 Rounds \n20 Goblet Squat\n10 Ring Rows \n10 Push Up to Pike \n10 Hollow Rocks"
-      },
-      {
-        "section": "Strength",
-        "category": "WOD",
-        "type": "General",
-        "comment": "15min E3mom\n3 Back Squats@ 87.5%"
-      },
-      {
-        "section": "Metcon",
-        "category": "WOD",
-        "type": "General",
-        "comment": "4 Rounds \n8 Sdhp(60/43) \n12 Alt Db Box Step Overs(22.5/15) \n16 C2B/Pull Ups/Jpu\n\n\n20min T.c."
-      }
-    ],
     "2026-12-31": [
       {
         "section": "Warm Up",
@@ -102,6 +82,7 @@
     "2027-01-09": [],
     "2027-01-10": [],
     "2027-01-11": [],
-    "2027-01-12": []
+    "2027-01-12": [],
+    "2027-01-13": []
   }
 }
