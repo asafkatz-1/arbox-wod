@@ -1,20 +1,6 @@
 {
-  "fetched_at": "2027-01-01T17:42:57.381663+02:00",
+  "fetched_at": "2027-01-02T05:40:37.178689+02:00",
   "days": {
-    "2027-01-01": [
-      {
-        "section": "Warm Up",
-        "category": "WOD",
-        "type": "General",
-        "comment": "2 Rounds \n10 SPT \n5/5 Half Kneeling Shoulder Rotations \n15 Akbs\n10/10 Kb Press \n10 Kb Goblet Squat"
-      },
-      {
-        "section": "Metcon",
-        "category": "WOD",
-        "type": "General",
-        "comment": "35min Amrap\nIn Pairs\n\n20 Front Squats(70/50) \n27/24 Cal Row/Bike/Ski\n20 Power Clean(70/50) \n27 Box Jumps"
-      }
-    ],
     "2027-01-02": [
       {
         "section": "Warm Up",
@@ -58,6 +44,7 @@
     "2027-01-11": [],
     "2027-01-12": [],
     "2027-01-13": [],
-    "2027-01-14": []
+    "2027-01-14": [],
+    "2027-01-15": []
   }
 }
